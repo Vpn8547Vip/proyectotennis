@@ -1,0 +1,39 @@
+# Godot 4
+.godot/
+
+# Builds / exports
+builds/
+exports/
+*.exe
+*.pck
+*.zip
+
+# Blender backups / temporary files
+*.blend1
+*.blend2
+*.tmp
+*.bak
+*.old
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor
+.vscode/
+
+# Android export folder
+/android/
+
+# Godot generated import sidecars are recreated on import
+*.import
+!assets/environment/models/Barrio_TUS_OBJETOS_FINAL.glb.import
+!assets/ball/models/soccer_ball_realistic.glb.import
+
+# Python/editor caches
+__pycache__/
+*.pyc
+*.rar
+*.7z
+*.log
